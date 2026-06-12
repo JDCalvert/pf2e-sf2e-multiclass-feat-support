@@ -1,0 +1,36 @@
+{
+    "id": "pf2e-sf2e-multiclass-feat-support",
+    "title": "PF2e/SF2e Multiclass Feat Support",
+    "description": "Utility module to add support for multiclass feats that grant class feats.",
+    "version": "1.0.0",
+    "authors": [
+        {
+            "name": "JDCalvert"
+        }
+    ],
+    "compatibility": {
+        "minimum": "12",
+        "verified": "14"
+    },
+    "relationships": {
+        "systems": [
+            {
+                "id": "pf2e",
+                "type": "system"
+            },
+            {
+                "id": "sf2e",
+                "type": "system"
+            }
+        ]
+    },
+    "url": "https://github.com/JDCalvert/pf2e-sf2e-multiclass-feat-support",
+    "manifest": "https://github.com/JDCalvert/pf2e-sf2e-multiclass-feat-support/releases/latest/download/module.json",
+    "download": "https://github.com/JDCalvert/pf2e-sf2e-multiclass-feat-support/releases/download/1.0.0/pf2e-sf2e-multiclass-feat-support.zip",
+    "readme": "https://github.com/JDCalvert/pf2e-sf2e-multiclass-feat-support",
+    "bugs": "https://github.com/JDCalvert/pf2e-sf2e-multiclass-feat-support/issues",
+    "changelog": "https://github.com/JDCalvert/pf2e-sf2e-multiclass-feat-support/blob/main/CHANGELOG.md",
+    "esmodules": [
+        "scripts/main.js"
+    ]
+}
