@@ -2,7 +2,7 @@
 A small module for the Foundry VTT Pathfinder 2e and Starfinder 2e systems that enable improved support for "advanced" multiclass feats.
 
 ![Github All Releases](https://img.shields.io/github/downloads/JDCalvert/pf2e-sf2e-multiclass-feat-support/total.svg)
-![Github Latest Release](https://img.shields.io/github/downloads/JDCalvert/pf2e-sf2e-multiclass-feat-support/1.0.0/total)
+![Github Latest Release](https://img.shields.io/github/downloads/JDCalvert/pf2e-sf2e-multiclass-feat-support/1.0.1/total)
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jdcalvert)
 
